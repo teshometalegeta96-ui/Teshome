@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ፈጣን የመንግስት አገልግሎት</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>ፈጣን የመንግስት አገልግሎት</h1>
+    </header>
+
+    <main>
+        <section id="register-section">
+            <h2>ይመዝገቡ</h2>
+            <form id="registerForm">
+                <input type="text" id="name" placeholder="ሙሉ ስም" required>
+                <input type="email" id="email" placeholder="ኢሜይል" required>
+                <input type="text" id="service" placeholder="አገልግሎት" required>
+                <button type="submit">መዝግብ</button>
+            </form>
+        </section>
+
+        <section id="users-section">
+            <h2>የተመዘገቡ ሰዎች</h2>
+            <table id="usersTable">
+                <thead>
+                    <tr>
+                        <th>ስም</th>
+                        <th>ኢሜይል</th>
+                        <th>አገልግሎት</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 ፈጣን አገልግሎት</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
